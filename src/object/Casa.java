@@ -15,5 +15,23 @@ public class Casa {
         casa.construir();
 
         casa.pintar();
+
+        casa.mudarCorParede("Rosa");
+
+        int resultado = casa.somarMetragrem();
+        System.out.println(resultado);
+
+        casa.alterarCaracteristicas(100, 2, 2, "Madeira");
+
+        PlantaCasa casaVizinho = new PlantaCasa();
+
+        casaVizinho.metragem = 200;
+        casaVizinho.material = "Alvenaria";
+        casaVizinho.numeroBanheiro = 1;
+        casaVizinho.numeroQuartos = 1;
+        casaVizinho.cor = "Amarela";
+
+        casaVizinho.construir();
+        casaVizinho.pintar();
     }
 }
