@@ -1,4 +1,4 @@
-package execao.verificada.naoverificada;
+package execao.naoverificada;
 
 import java.util.Scanner;
 
